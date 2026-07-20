@@ -1,0 +1,25 @@
+{
+  "name": "cli-template",
+  "version": "0.1.0",
+  "description": "Template CLI tool (TypeScript + tsx)",
+  "type": "module",
+  "bin": {
+    "mytool": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@11.15.1",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.0",
+    "typescript": "^5.6.0"
+  }
+}
